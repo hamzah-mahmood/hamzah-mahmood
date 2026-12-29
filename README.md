@@ -54,9 +54,14 @@
 
 </details>
 
-<details>
+<details open>
   <summary>Public repositories</summary>
 
-  Most of my work lives in private client repositories. The public repos here are small, self-contained projects that show how I structure things — a Laravel multi-tenant API starter, a Vue 3 + TypeScript admin frontend, and a Fastify sidecar service. Coming soon.
+  Most of my work lives in private client repositories. These two are small, self-contained starters that show how I structure things — each with tests, static analysis, Docker and CI.
+
+  | Repository | What it shows | CI |
+  |---|---|---|
+  | [**laravel-saas-starter**](https://github.com/hamzah-mahmood/laravel-saas-starter) | API-first multi-tenant Laravel 12 skeleton: tenant scoping that fails closed, Sanctum, role → permission policies, invitations, append-only audit log. Pest (35 tests on SQLite + MySQL), PHPStan, Pint, Docker. | [![ci](https://github.com/hamzah-mahmood/laravel-saas-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/hamzah-mahmood/laravel-saas-starter/actions) |
+  | [**vue3-admin-starter**](https://github.com/hamzah-mahmood/vue3-admin-starter) | Vue 3 + TypeScript admin starter: single-flight token refresh, three-layer RBAC, server-side DataTable, MSW mock API. Vitest (24 tests), ESLint, `vue-tsc` strict, nginx Docker image. | [![ci](https://github.com/hamzah-mahmood/vue3-admin-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/hamzah-mahmood/vue3-admin-starter/actions) |
 
 </details>
